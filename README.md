@@ -1,6 +1,6 @@
 # Weather Dashboard
 
-A beautiful, modern weather dashboard built with Next.js, React, and Tailwind CSS. Search for any city and get current weather conditions plus a 5-day forecast.
+A beautiful, modern weather dashboard built with Next.js, React, and Tailwind CSS. Search for any city and get current weather conditions plus a 5-day forecast, by Ensar Xhemajli.
 
 ## Features
 
@@ -77,4 +77,5 @@ You can customize the dashboard by:
 ## License
 
 MIT
+
 
